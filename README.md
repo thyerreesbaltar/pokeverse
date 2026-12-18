@@ -16,7 +16,7 @@
 
 ## 📖 Sobre o Projeto
 
-O **Pokeverse** é uma Single Page Application (SPA) moderna, fluida e responsiva criada para quem ama o universo Pokémon. Além de funcionar como uma enciclopédia completa de monstrinhos de bolso com busca e detalhes aprofundados, a aplicação oferece uma central de entretenimento com mini-jogos temáticos desafiadores.
+O **Pokeverse** é uma Single Page Application (SPA) moderna, fluida e responsiva criada para quem ama o universo Pokémon. Além de funcionar como uma enciclopédia completa de pokémons com busca e detalhes aprofundados, a aplicação oferece uma central de entretenimento com mini-jogos temáticos desafiadores.
 
 ---
 
@@ -36,7 +36,7 @@ O **Pokeverse** é uma Single Page Application (SPA) moderna, fluida e responsiv
 
 | Mini-Jogo | Descrição | Destaques |
 | :--- | :--- | :--- |
-| ❓ **Qual é esse Pokémon?** | Inspirado na clássica transição do anime dos anos 90/2000! Adivinhe qual criatura está oculta sob a silhueta misteriosa. | • Sistema de até **5 dicas progressivas**<br>• Contador de tentativas<br>• Revelação animada e feedback instantâneo |
+| ❓ **Qual é esse Pokémon?** | Inspirado na clássica transição do anime dos anos 90/2000! Adivinhe qual pokémon está oculta sob a silhueta misteriosa. | • Sistema de até **5 dicas progressivas**<br>• Contador de tentativas<br>• Revelação animada e feedback instantâneo |
 | 🧠 **PokéMemória (Jogo da Memória)** | Encontre os pares correspondentes dos Pokémons antes que o tempo acabe! | • **3 Níveis de dificuldade**<br>• Efeito visual 3D *flip card*<br>• Temporizador dinâmico desafiador |
 | 🎯 **PokéQuiz** | Teste seus conhecimentos e descubra se você realmente tem o que é preciso para ser um Mestre Pokémon! | • Perguntas temáticas de múltipla escolha<br>• Barra de progresso e indicador de pontuação<br>• Opção de rever respostas e jogar novamente |
 
@@ -125,5 +125,5 @@ npm install -g @angular/cli
 ---
 
 <p align="center">
-  Desenvolvido com ⚡ e ❤️ por <strong>Thyerre Baltar</strong>.
+  Desenvolvido com ⚡ e ❤️ por <strong>Thyerre Esbaltar</strong>.
 </p>
